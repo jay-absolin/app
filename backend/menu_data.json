@@ -1,0 +1,4100 @@
+{
+  "Café Plus": {
+    "A LA CARTE BREAKFAST": {
+      "Breakfast": [
+        {
+          "name": "Continental Breakfast",
+          "description": "Selection of preserved juice, Baker's basket with butter & preserves. Choice of tea / coffee / hot chocolate / milk",
+          "prices_in_inr": [
+            435
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "continental-breakfast"
+          },
+          "tags": []
+        },
+        {
+          "name": "Healthy Breakfast",
+          "description": "Freshly squeezed juice, choice of cereals, freshly slice seasonal fruit. Choice of tea / coffee / hot chocolate / milk",
+          "prices_in_inr": [
+            415
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "healthy-breakfast"
+          },
+          "tags": []
+        },
+        {
+          "name": "American Breakfast",
+          "description": "Selection of preserved juice, baker's basket with butter & preserves. Selection of cereals, eggs to order as per your liking. Selection of breakfast meats, choice of tea / coffee / hot chocolate / milk",
+          "prices_in_inr": [
+            465
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "american-breakfast"
+          },
+          "tags": []
+        },
+        {
+          "name": "Southern Breakfast",
+          "description": "Selection of Idli or Vada / Dosa or Uttapam served with sambhar & chutneys. Choice of coffee / tea",
+          "prices_in_inr": [
+            385
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "southern-breakfast"
+          },
+          "tags": []
+        },
+        {
+          "name": "Idli",
+          "description": "Freshly steamed rice lentil cakes, served with home - made sambar and chutneys",
+          "prices_in_inr": [
+            200
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "idli"
+          },
+          "tags": []
+        },
+        {
+          "name": "Dosa",
+          "description": "Home style rice and lentil pancake with an option of plain / masala / onion & karam podi dosa. Served with home - made sambar and chutneys.",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "dosa"
+          },
+          "tags": []
+        },
+        {
+          "name": "Poori Bhaji",
+          "description": "Deep fried Indian wheat bread served with potato curry & pickle",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "poori-bhaji"
+          },
+          "tags": []
+        },
+        {
+          "name": "Egg To Order",
+          "description": "Three eggs cooked as per your liking, served with chicken sausage grilled tomato, hash brown potato, two slices of toast bread ( White / Brown ) with Butter or Jam",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "egg-to-order"
+          },
+          "tags": []
+        },
+        {
+          "name": "American Pancakes / French Toast",
+          "description": "Served with maple syrup, crème & seasonal cut fruits",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "american-pancakes-french-toast"
+          },
+          "tags": []
+        },
+        {
+          "name": "Selection of Breakfast Cereal",
+          "description": "Cornflakes / Chcocoflakes / Muesli / Wheat Flakes served with a choice of full cream or skimmed milk",
+          "prices_in_inr": [
+            200
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "selection-of-breakfast-cereal"
+          },
+          "tags": []
+        },
+        {
+          "name": "Breakfast Pastries ( 5 Pieces )",
+          "description": "Selection of Danish pastry / croissant / muffin / banana bread & white or brown bread served along with butter and preserves",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "a-la-carte-breakfast",
+            "subcategory": "breakfast",
+            "item": "breakfast-pastries-5-pieces"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "ROUND THE CLOCK DRINKS": {
+      "Beverages": [
+        {
+          "name": "Gourmet Teas",
+          "description": "Masala chai / ginger / plain / green / lemon",
+          "prices_in_inr": [
+            200
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "gourmet-teas"
+          },
+          "tags": []
+        },
+        {
+          "name": "Iced Tea",
+          "description": "Available in flavours of lemon, peach, passion fruit & strawberry",
+          "prices_in_inr": [
+            200
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "iced-tea"
+          },
+          "tags": []
+        },
+        {
+          "name": "Americano Coffee",
+          "description": "A double shot of espresso with hot water",
+          "prices_in_inr": [
+            225
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "americano-coffee"
+          },
+          "tags": []
+        },
+        {
+          "name": "Espresso",
+          "description": "Concentrated coffee brewed by forcing small amount of boiling water, under pressure, through finely ground coffee beans",
+          "prices_in_inr": [
+            225
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "espresso"
+          },
+          "tags": []
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Prepared with espresso, hot milk & steamed milk foam",
+          "prices_in_inr": [
+            225
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "cappuccino"
+          },
+          "tags": []
+        },
+        {
+          "name": "Cafe Latte",
+          "description": "Espresso with milk, tall & light coffee",
+          "prices_in_inr": [
+            225
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "cafe-latte"
+          },
+          "tags": []
+        },
+        {
+          "name": "South Indian Filter Coffee",
+          "description": "Classic South Indian style coffee brewed from freshly ground coffee beans",
+          "prices_in_inr": [
+            225
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "south-indian-filter-coffee"
+          },
+          "tags": []
+        },
+        {
+          "name": "Hot Chocolate",
+          "description": "Made with cocoa powder & hot milk",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "hot-chocolate"
+          },
+          "tags": []
+        },
+        {
+          "name": "Aerated Drinks & Diet Aerated Drinks",
+          "description": "",
+          "prices_in_inr": [
+            150
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "aerated-drinks-diet-aerated-drinks"
+          },
+          "tags": []
+        },
+        {
+          "name": "Preserved Fruit Juice Per Glass",
+          "description": "Apple, cranberry, mango, orange & pineapple",
+          "prices_in_inr": [
+            165
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "preserved-fruit-juice-per-glass"
+          },
+          "tags": []
+        },
+        {
+          "name": "Seasonal Fresh fruit juice",
+          "description": "",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "seasonal-fresh-fruit-juice"
+          },
+          "tags": []
+        },
+        {
+          "name": "Fresh Lime Water / Soda",
+          "description": "Carbonated water / water flavoured with fresh lemon juice. Available in sweet or salt",
+          "prices_in_inr": [
+            175
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "fresh-lime-water-soda"
+          },
+          "tags": []
+        },
+        {
+          "name": "Veen Water Bottle (Glass)",
+          "description": "",
+          "prices_in_inr": [
+            150
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "veen-water-bottle-glass"
+          },
+          "tags": []
+        },
+        {
+          "name": "Lassi (Sweet / Salted / Masala )",
+          "description": "Traditional yogurt drink, available in sweet / salted",
+          "prices_in_inr": [
+            200
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "lassi-sweet-salted-masala"
+          },
+          "tags": []
+        },
+        {
+          "name": "Cold Coffee/ Cold Coffee with Ice Cream",
+          "description": "",
+          "prices_in_inr": [
+            195,
+            225
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "cold-coffee-cold-coffee-with-ice-cream"
+          },
+          "tags": []
+        },
+        {
+          "name": "Milk Shake/ Milk Shake with Ice-cream",
+          "description": "Available in flavours of Vanilla / Strawberry / Chocolate / Butterscotch / Mango",
+          "prices_in_inr": [
+            195,
+            225
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "round-the-clock-drinks",
+            "subcategory": "beverages",
+            "item": "milk-shake-milk-shake-with-ice-cream"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "SIP & SAVOR": {
+      "LUNCH & DINNER": [
+        {
+          "name": "Minestrone",
+          "description": "A flavourful tomato based traditional Italian soup made with varity of fresh vegetables, beans or pasta",
+          "prices_in_inr": [
+            200
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "sip-savor",
+            "subcategory": "lunch-dinner",
+            "item": "minestrone"
+          },
+          "tags": []
+        },
+        {
+          "name": "Hot & Sour / Sweet Corn / Manchow",
+          "description": "Choice of Chinese all time favourite soup ( Veg / Chicken )",
+          "prices_in_inr": [
+            200,
+            225
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "sip-savor",
+            "subcategory": "lunch-dinner",
+            "item": "hot-sour-sweet-corn-manchow"
+          },
+          "tags": []
+        },
+        {
+          "name": "Cream Soup",
+          "description": "Available in Mushroom, Tomato & Chicken. A rich, smooth, and velvety soup made with a base of milk or cream, often thickened with a roux or pureed ingredients",
+          "prices_in_inr": [
+            200,
+            225
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "sip-savor",
+            "subcategory": "lunch-dinner",
+            "item": "cream-soup"
+          },
+          "tags": []
+        },
+        {
+          "name": "Choice of Shorba",
+          "description": "Available in Tomato & Murgh. A flavorful and aromatic Indian soup, spiced with a blend of traditional herbs and seasonings.",
+          "prices_in_inr": [
+            200,
+            225
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "sip-savor",
+            "subcategory": "lunch-dinner",
+            "item": "choice-of-shorba"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "GARDEN OF FRESHNESS": {
+      "LUNCH & DINNER": [
+        {
+          "name": "Fresh Garden Green Salad",
+          "description": "Cucumber, carrot, tomato & onion",
+          "prices_in_inr": [
+            165
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "garden-of-freshness",
+            "subcategory": "lunch-dinner",
+            "item": "fresh-garden-green-salad"
+          },
+          "tags": []
+        },
+        {
+          "name": "Greek Salad",
+          "description": "A refreshing and vibrant Mediterranean salad made with fresh ingredients like cherry tomatoes, cucumber,red onions,bellpeppers and olives topped with feta cheese",
+          "prices_in_inr": [
+            300
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "garden-of-freshness",
+            "subcategory": "lunch-dinner",
+            "item": "greek-salad"
+          },
+          "tags": []
+        },
+        {
+          "name": "Caesar Salad",
+          "description": "Available in both vegateables & chicken. A classic dish featuring crisp iceberg or romaine lettuce, tossed in rich tangy dressing made with garlic, cheese and eggyolk.",
+          "prices_in_inr": [
+            250,
+            300
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "garden-of-freshness",
+            "subcategory": "lunch-dinner",
+            "item": "caesar-salad"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "THE GRAND BEGINNING": {
+      "LUNCH & DINNER": [
+        {
+          "name": "Veg Manchurian",
+          "description": "Dumpling of veg deep fried and tossed with manchurian sauce",
+          "prices_in_inr": [
+            350
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "veg-manchurian"
+          },
+          "tags": []
+        },
+        {
+          "name": "Gobi Manchurian",
+          "description": "Florets of cauliflower deep fried and tossed with manchurian sauce",
+          "prices_in_inr": [
+            350
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "gobi-manchurian"
+          },
+          "tags": []
+        },
+        {
+          "name": "Mushroom Salt & Pepper",
+          "description": "Crispy fried mushrooms tossed in garlic,onions and chillis with coarse sald and cracked peppers",
+          "prices_in_inr": [
+            350
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "mushroom-salt-pepper"
+          },
+          "tags": []
+        },
+        {
+          "name": "Five Spiced Babycorn",
+          "description": "Tender babycorn fried to crispy crunchy texture & stir fried with a fragnant blend of chineese five spice mix",
+          "prices_in_inr": [
+            375
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "five-spiced-babycorn"
+          },
+          "tags": []
+        },
+        {
+          "name": "Sriraacha Chilli American Corn",
+          "description": "Corn kernals tossed with onion, bellpeppers and sriraacha sauce with cracked peppers and chillies",
+          "prices_in_inr": [
+            350
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "sriraacha-chilli-american-corn"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chilli Garlic Cheese Toast",
+          "description": "Tasty cheese toast spiced with chilies and garlic and gratinated",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "chilli-garlic-cheese-toast"
+          },
+          "tags": []
+        },
+        {
+          "name": "Hara Bhara Kabab",
+          "description": "Deep fried and served with mint chutney and laccha salad",
+          "prices_in_inr": [
+            355
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "hara-bhara-kabab"
+          },
+          "tags": []
+        },
+        {
+          "name": "Bharwan Tandoori Kumbh",
+          "description": "Mushroom marinated overnight in spicy & tangy yogurt saffron marinade and chargrilled to perfection",
+          "prices_in_inr": [
+            375
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "bharwan-tandoori-kumbh"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chilli Paneer",
+          "description": "Soft paneer cubes, batter-fried to a crispy golden perfection and tossed in a sauce made with soy sauce, garlic, bell peppers, and fiery chilies",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "chilli-paneer"
+          },
+          "tags": []
+        },
+        {
+          "name": "Paneer Majestik",
+          "description": "Deep fried paneer strips tossed in aromatic spice tadka and finshed in yogurt based sauce",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "paneer-majestik"
+          },
+          "tags": []
+        },
+        {
+          "name": "Paneer 65",
+          "description": "Deep fried paneer marinated with south indian chilli & spices",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "paneer-65"
+          },
+          "tags": []
+        },
+        {
+          "name": "Paneer Tikka",
+          "description": "Succulent cubes of paneer paired with onion & capsicum marinated in a blend of yogurt & indian spices, roasted in clay oven",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "paneer-tikka"
+          },
+          "tags": []
+        },
+        {
+          "name": "Paneer Malai Tikka",
+          "description": "Succulent cubes of paneer paired with onion & capsicum marinated in a blend of cashew nuts, yogurt & mild indian spices, then roasted in clay oven",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "paneer-malai-tikka"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chilli Chicken",
+          "description": "Chicken pieces are marinated, crispy-fried, and tossed in a spicy, tangy sauce made with soy sauce, garlic, chilies, and bell peppers",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "chilli-chicken"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chicken 65",
+          "description": "Chicken marinated with South Indian chilli & Spices and tossed in yogurt based sauce",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "chicken-65"
+          },
+          "tags": []
+        },
+        {
+          "name": "Drumbs of Heaven",
+          "description": "Frenched chicken wings deep fried until crisp and tossed in flavour full spicy and slightly sweet sauce",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "drumbs-of-heaven"
+          },
+          "tags": []
+        },
+        {
+          "name": "Murgh Tikka",
+          "description": "Boneless chicken marinated with tandoori masala & spices cooked in clay oven tandoor , served with mint chutney and laccha salad",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "murgh-tikka"
+          },
+          "tags": []
+        },
+        {
+          "name": "Murgh Malai Kebab",
+          "description": "Boneless chicken marinated with tandoori masala & spices cooked in clay oven tandoor , served with mint chutney and laccha salad",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "murgh-malai-kebab"
+          },
+          "tags": []
+        },
+        {
+          "name": "Reshami Kebab",
+          "description": "Boneless chicken marinated with rich creamy blend of yogurt, cashews and mild spices cooked in clay oven & rolled in sugar strings",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "reshami-kebab"
+          },
+          "tags": []
+        },
+        {
+          "name": "Cotton Kebab",
+          "description": "Tender chicken breasts pounded thin, marinated, stuffed and rolled around and then skewered and grilled",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "cotton-kebab"
+          },
+          "tags": []
+        },
+        {
+          "name": "Bhatti Ka Murg (Half / Full)",
+          "description": "Indian roast chicken marinated in marination and spices cooked in clay oven and served with mint chutney and laccha salad",
+          "prices_in_inr": [
+            450,
+            700
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "bhatti-ka-murg-half-full"
+          },
+          "tags": []
+        },
+        {
+          "name": "Peri Peri Chicken Wings",
+          "description": "Spicy, garlicy and smoked fried chicken wings marinated with peri peri seasoning and fried to perfection",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "peri-peri-chicken-wings"
+          },
+          "tags": []
+        },
+        {
+          "name": "Kothimeera Kodi Vepudu",
+          "description": "Boneless chicken cubes cooked along with house made chefs secret coriander & chilli paste",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "kothimeera-kodi-vepudu"
+          },
+          "tags": []
+        },
+        {
+          "name": "Andhra Pepper Chicken",
+          "description": "Andhra prepration of chicken pan fried with black peppers and local spice blend",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "andhra-pepper-chicken"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chepa Vepudu",
+          "description": "Boneless fish marinade with local spices and shallow fried",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "chepa-vepudu"
+          },
+          "tags": []
+        },
+        {
+          "name": "Crumb Fried Fish Fillet",
+          "description": "A crunchy and flavorful dish made by coating tender fish fillets in seasoned breadcrumbs and frying them to golden perfection",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "crumb-fried-fish-fillet"
+          },
+          "tags": []
+        },
+        {
+          "name": "Ajwaini Macchi Tikka",
+          "description": "Chunck of fish marinated with Indian spices with carrom seed flavour and cooked in clay pot tandoor served with mint chutney and laccha salad",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "ajwaini-macchi-tikka"
+          },
+          "tags": []
+        },
+        {
+          "name": "Karvepaku Royyala Vepudu",
+          "description": "Succulent prawns sautéed with a home style andhra spice blend",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "karvepaku-royyala-vepudu"
+          },
+          "tags": []
+        },
+        {
+          "name": "Butter Garlic Prawns",
+          "description": "Succulent prawns pan fried with a delicious combination of garlic and chilli flakes in butter",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "butter-garlic-prawns"
+          },
+          "tags": []
+        },
+        {
+          "name": "Miriyalu Mamsam vepudu",
+          "description": "Mutton cubes cooked in Andhra spice and tempered with shallots",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "miriyalu-mamsam-vepudu"
+          },
+          "tags": []
+        },
+        {
+          "name": "Peshawari Chapali Kebab(mutton)",
+          "description": "A popular \"Pashtun\" style minced lamb patty, seasoned with a blend of chefs special spices & shallow fried untill charred",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-grand-beginning",
+            "subcategory": "lunch-dinner",
+            "item": "peshawari-chapali-kebab-mutton"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "MAINS": {
+      "LUNCH & DINNER": [
+        {
+          "name": "Andaaz E Paneer",
+          "description": "Cottage cheese cooked with your favourite indian gravy , butter masala / green peas / palak / kadhai",
+          "prices_in_inr": [
+            425
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "andaaz-e-paneer"
+          },
+          "tags": []
+        },
+        {
+          "name": "Subz Aap ki Pasand",
+          "description": "Vegetables cooked with your favourite Indian gravy Diwani Handi / Kadhai Veg / Kolhapuri",
+          "prices_in_inr": [
+            399
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "subz-aap-ki-pasand"
+          },
+          "tags": []
+        },
+        {
+          "name": "Bhindi Do Pyaza",
+          "description": "A popular north indian dish cooked with lots of onions and spices",
+          "prices_in_inr": [
+            399
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "bhindi-do-pyaza"
+          },
+          "tags": []
+        },
+        {
+          "name": "Aloo Gobi Ardaki",
+          "description": "Potato-Cauliflower a combination of two beloved vegetables cooked together with some simple spices and lots of ginger",
+          "prices_in_inr": [
+            399
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "aloo-gobi-ardaki"
+          },
+          "tags": []
+        },
+        {
+          "name": "Gobi Mutter",
+          "description": "A combination of Cauliflower and green peas cooked together in spiced onion-tomato gravy",
+          "prices_in_inr": [
+            399
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "gobi-mutter"
+          },
+          "tags": []
+        },
+        {
+          "name": "Mushroom, Baby Corn & Broccoli in Hot Garlic Sauce",
+          "description": "Braised mushroom & baby corn with broccoli in hot garlic sauce",
+          "prices_in_inr": [
+            399
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "mushroom-baby-corn-broccoli-in-hot-garlic-sauce"
+          },
+          "tags": []
+        },
+        {
+          "name": "Dal Tadka",
+          "description": "Split pigeon peas cooked untill soft and tempered with a flavourful tadka of ghee, cumin and spices",
+          "prices_in_inr": [
+            330
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "dal-tadka"
+          },
+          "tags": []
+        },
+        {
+          "name": "Dal Makhani",
+          "description": "Black lentils and rajma soaked overnight and slow cooked for hours to achieve a rich and velvety texture often finshed with lots of butter and cream",
+          "prices_in_inr": [
+            375
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "dal-makhani"
+          },
+          "tags": []
+        },
+        {
+          "name": "Punjabi Butter Chicken",
+          "description": "Chicken marinated & grilled in indian clay oven and simmered in a creamy tomato gravy and kasuri methi",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "punjabi-butter-chicken"
+          },
+          "tags": []
+        },
+        {
+          "name": "Kashmiri Rogan josh",
+          "description": "Lamb braised in rich onion, tomato and yogurt gravy flavoured with aromatic spices further flavoured with fennel",
+          "prices_in_inr": [
+            600
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "kashmiri-rogan-josh"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chicken in Hosin Sauce",
+          "description": "Chinese delicacy - chicken cooked with hoisin sauce with chef's secret spices",
+          "prices_in_inr": [
+            430
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "chicken-in-hosin-sauce"
+          },
+          "tags": []
+        },
+        {
+          "name": "Prawns in Hot Garlic Sauce",
+          "description": "A deep fried prawns tossed in spicy hot red chilli and garlic sauce",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "lunch-dinner",
+            "item": "prawns-in-hot-garlic-sauce"
+          },
+          "tags": []
+        }
+      ],
+      "General": [
+        {
+          "name": "Lasooni Tawa Subji",
+          "description": "A medley of fresh, seasonal vegetables cooked with a rich and aromatic garlic-based masala",
+          "prices_in_inr": [
+            399
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "",
+            "item": "lasooni-tawa-subji"
+          },
+          "tags": []
+        },
+        {
+          "name": "Veg Shabnam Biryani",
+          "description": "Fragrant basmati rice cooked with a medley of fresh vegetables, mushroom and paneer in a blend of aromatic spices",
+          "prices_in_inr": [
+            375
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "",
+            "item": "veg-shabnam-biryani"
+          },
+          "tags": []
+        },
+        {
+          "name": "Kaju Paneer Biryani",
+          "description": "Fragrant basmati rice cooked with soft paneer and crunchy cashews in a blend of aromatic spices",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "",
+            "item": "kaju-paneer-biryani"
+          },
+          "tags": []
+        },
+        {
+          "name": "Rara Murgh",
+          "description": "Slow cooked chicken pieces simmerd in a thick, flavorful gravy made with minced chicken, tomatoes, onions, and whole spices",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "",
+            "item": "rara-murgh"
+          },
+          "tags": []
+        },
+        {
+          "name": "Crab Biryani",
+          "description": "Crab slow-cooked with fragrant basmati rice, infused with a rich blend of coastal spices and coconut-based masala",
+          "prices_in_inr": [
+            490
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "mains",
+            "subcategory": "",
+            "item": "crab-biryani"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "RUSTIC LOCAL FLAVOURS": {
+      "LUNCH & DINNER": [
+        {
+          "name": "Drumstick Kaju Tomato",
+          "description": "Drumsticks cooked in a rich, creamy tomato gravy with cashews, offering a blend of nutty and spicy flavors",
+          "prices_in_inr": [
+            399
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "rustic-local-flavours",
+            "subcategory": "lunch-dinner",
+            "item": "drumstick-kaju-tomato"
+          },
+          "tags": []
+        },
+        {
+          "name": "Gutti Vankaya Kura",
+          "description": "An authentic and traditional spicy curry made with tender and small eggplant, slow cooked in peanut and coconut-based gravy",
+          "prices_in_inr": [
+            399
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "rustic-local-flavours",
+            "subcategory": "lunch-dinner",
+            "item": "gutti-vankaya-kura"
+          },
+          "tags": []
+        },
+        {
+          "name": "Tomato pappu",
+          "description": "A staple in every Telugu household, split piegon lentil dish, cooked with ripe tomatoes and finshed with a falvourful tempering",
+          "prices_in_inr": [
+            375
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "rustic-local-flavours",
+            "subcategory": "lunch-dinner",
+            "item": "tomato-pappu"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chepala Pulusu",
+          "description": "Traditional andhra style fish stew cooked in spicy and tangy onion tomato gravy",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "rustic-local-flavours",
+            "subcategory": "lunch-dinner",
+            "item": "chepala-pulusu"
+          },
+          "tags": []
+        },
+        {
+          "name": "Kodi Guddu iguru",
+          "description": "Boiled eggs cooked with local south Indian spices, onion and tomato masala",
+          "prices_in_inr": [
+            425
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "rustic-local-flavours",
+            "subcategory": "lunch-dinner",
+            "item": "kodi-guddu-iguru"
+          },
+          "tags": []
+        },
+        {
+          "name": "Royyala Iguru",
+          "description": "Hot and spicy andhra prawns stir fried in thick onion tomato gravy",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "rustic-local-flavours",
+            "subcategory": "lunch-dinner",
+            "item": "royyala-iguru"
+          },
+          "tags": []
+        },
+        {
+          "name": "Mirapakaya Kodi Masala",
+          "description": "Tender chicken sautéed with onion, freshly ground spices and pungent chilli paste",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "rustic-local-flavours",
+            "subcategory": "lunch-dinner",
+            "item": "mirapakaya-kodi-masala"
+          },
+          "tags": []
+        },
+        {
+          "name": "Andhra Kodi Kura",
+          "description": "A traditional andhra style chicken curry, spicy and hot with bursting flavours",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "rustic-local-flavours",
+            "subcategory": "lunch-dinner",
+            "item": "andhra-kodi-kura"
+          },
+          "tags": []
+        },
+        {
+          "name": "Gongura Mamsam",
+          "description": "A mutton prepration that combines the tanginess of gongura leaves and aromatic spices",
+          "prices_in_inr": [
+            600
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "rustic-local-flavours",
+            "subcategory": "lunch-dinner",
+            "item": "gongura-mamsam"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "EXQUISITE RICE CREATIONS": {
+      "LUNCH & DINNER": [
+        {
+          "name": "Peas Pulao",
+          "description": "A fragrant and flavorful rice dish made with basmati rice, green peas, and aromatic spices",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "peas-pulao"
+          },
+          "tags": []
+        },
+        {
+          "name": "Nizami Tarkari Biryani",
+          "description": "Flavorful vegetarian biryani from the kitchens of the Nizams featuring a medley of fresh vegetables cooked with fragrant basmati rice and aromatic spices",
+          "prices_in_inr": [
+            375
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "nizami-tarkari-biryani"
+          },
+          "tags": []
+        },
+        {
+          "name": "Hyderabadi Murgh Dum Biryani",
+          "description": "Marinated chicken and fragrant basmati rice cooked together on dum allowing the flavours to blend beautifully with both meat and rice",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "hyderabadi-murgh-dum-biryani"
+          },
+          "tags": []
+        },
+        {
+          "name": "Mutton Biryani",
+          "description": "Tender marinated mutton cooked with aromatic spices and fluffy basmati rice, prepared using a dum cooking method for a rich, infused flavor",
+          "prices_in_inr": [
+            625
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "mutton-biryani"
+          },
+          "tags": []
+        },
+        {
+          "name": "Mutton Ghee Roast Biryani",
+          "description": "A south indian dish where mutton is cooked in ghee and aromatic spices, layered with fragrant basmati rice",
+          "prices_in_inr": [
+            625
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "mutton-ghee-roast-biryani"
+          },
+          "tags": []
+        },
+        {
+          "name": "Kodi Vepudu Biryani",
+          "description": "Hot and spicy andhra chicken fry, layerd over a flavoured biryani rice",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "kodi-vepudu-biryani"
+          },
+          "tags": []
+        },
+        {
+          "name": "Steamed Rice",
+          "description": "",
+          "prices_in_inr": [
+            200
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "steamed-rice"
+          },
+          "tags": []
+        },
+        {
+          "name": "Bise Belle Bath",
+          "description": "A Karnataka special, lentils and rice prepration with vegetables and a super aromatic secret spice powder",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "bise-belle-bath"
+          },
+          "tags": []
+        },
+        {
+          "name": "Curd Rice",
+          "description": "A comforting and refreshing indian dish, made by mixing cooked rice with curd and tempered with aromatic spices",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "curd-rice"
+          },
+          "tags": []
+        },
+        {
+          "name": "Nasi Goreng",
+          "description": "National dish of Indonesia, a non veg fried rice which is traditionally served with a fried egg, prawn crackers and chicken satay",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "nasi-goreng"
+          },
+          "tags": []
+        },
+        {
+          "name": "Hakka Noodles",
+          "description": "Vegetables / Chicken / Mixed",
+          "prices_in_inr": [
+            325,
+            375,
+            425
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "hakka-noodles"
+          },
+          "tags": []
+        },
+        {
+          "name": "Fried Rice",
+          "description": "Vegetables /Chickeen / Mixed",
+          "prices_in_inr": [
+            325,
+            375,
+            425
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "exquisite-rice-creations",
+            "subcategory": "lunch-dinner",
+            "item": "fried-rice"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "INDIAN BREADS": {
+      "LUNCH & DINNER": [
+        {
+          "name": "Tandoori Roti",
+          "description": "",
+          "prices_in_inr": [
+            75
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "indian-breads",
+            "subcategory": "lunch-dinner",
+            "item": "tandoori-roti"
+          },
+          "tags": []
+        },
+        {
+          "name": "Lachha / Pudina Parantha",
+          "description": "",
+          "prices_in_inr": [
+            80
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "indian-breads",
+            "subcategory": "lunch-dinner",
+            "item": "lachha-pudina-parantha"
+          },
+          "tags": []
+        },
+        {
+          "name": "Plain Naan / Butter Naan / Garlic Naan / Cheese Naan",
+          "description": "",
+          "prices_in_inr": [
+            75,
+            80,
+            85,
+            90
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "indian-breads",
+            "subcategory": "lunch-dinner",
+            "item": "plain-naan-butter-naan-garlic-naan-cheese-naan"
+          },
+          "tags": []
+        },
+        {
+          "name": "Assorted Bread Basket",
+          "description": "(One each of all the breads)",
+          "prices_in_inr": [
+            245
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "indian-breads",
+            "subcategory": "lunch-dinner",
+            "item": "assorted-bread-basket"
+          },
+          "tags": []
+        },
+        {
+          "name": "Choice of Kulcha",
+          "description": "Paneer / Aloo / Gobhi / Pyaz served with curd",
+          "prices_in_inr": [
+            195
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "indian-breads",
+            "subcategory": "lunch-dinner",
+            "item": "choice-of-kulcha"
+          },
+          "tags": []
+        },
+        {
+          "name": "Phulka Plain / Butter (2 pcs)",
+          "description": "",
+          "prices_in_inr": [
+            75
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "indian-breads",
+            "subcategory": "lunch-dinner",
+            "item": "phulka-plain-butter-2-pcs"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "INTERNATIONAL SELECTION": {
+      "LUNCH & DINNER": [
+        {
+          "name": "Grilled Chicken Breast",
+          "description": "Served with butter tossed veggies, herbed rice and mushroom sauce",
+          "prices_in_inr": [
+            575
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "international-selection",
+            "subcategory": "lunch-dinner",
+            "item": "grilled-chicken-breast"
+          },
+          "tags": []
+        },
+        {
+          "name": "Panfried Fish",
+          "description": "Served with butter tossed veggies ,herbed rice and caper butter sauce",
+          "prices_in_inr": [
+            575
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "international-selection",
+            "subcategory": "lunch-dinner",
+            "item": "panfried-fish"
+          },
+          "tags": []
+        },
+        {
+          "name": "Fish & Chips",
+          "description": "A favourite english recipe of fish fillets marinated & crumbed fried and served with house salad, french fries & tartar sauce",
+          "prices_in_inr": [
+            575
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "international-selection",
+            "subcategory": "lunch-dinner",
+            "item": "fish-chips"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "PASTA": {
+      "LUNCH & DINNER": [
+        {
+          "name": "Alfedo with Vegetables / Chicken",
+          "description": "Available in Penne / Spaghetti / Macaroni",
+          "prices_in_inr": [
+            375,
+            400
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "pasta",
+            "subcategory": "lunch-dinner",
+            "item": "alfedo-with-vegetables-chicken"
+          },
+          "tags": []
+        },
+        {
+          "name": "Arrabiata Vegetables / Chicken",
+          "description": "Available in Penne / Spaghetti / Macaroni",
+          "prices_in_inr": [
+            375,
+            400
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "pasta",
+            "subcategory": "lunch-dinner",
+            "item": "arrabiata-vegetables-chicken"
+          },
+          "tags": []
+        },
+        {
+          "name": "Bolognaise chicken",
+          "description": "Available in Penne / Spaghetti / Macaroni",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "pasta",
+            "subcategory": "lunch-dinner",
+            "item": "bolognaise-chicken"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "THE SIGNATURE COLLECTION": {
+      "General": [
+        {
+          "name": "Bharwan Paneer Tikka",
+          "description": "Paneer slices stuffed with nuts, aromatic herbs and chefs secret spices, grilled to perfection in tandoor",
+          "prices_in_inr": [
+            410
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "bharwan-paneer-tikka"
+          },
+          "tags": []
+        },
+        {
+          "name": "Protein Kebab",
+          "description": "Nutrient-rich soya granules, blended with aromatic spices, fresh herbs, and a touch of gram flour for the perfect crisy & soft flavourful centre",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "protein-kebab"
+          },
+          "tags": []
+        },
+        {
+          "name": "Thread Paneer",
+          "description": "Soft and succulent batons of paneer marinated and wrapped in delicate, crunchy wontron strips and fried to golden crunchy perfection",
+          "prices_in_inr": [
+            410
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "thread-paneer"
+          },
+          "tags": []
+        },
+        {
+          "name": "Thread Chicken",
+          "description": "Juicy chicken strips which are marinated in a blend of aromatic spices and wrapped in delicate crunchy wonton wraps & fried to golden crunchy perfection",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "thread-chicken"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chicken Candika",
+          "description": "Soft chicken pieces marinated and coated with boiled rice and deep fried & tossed in a sweet, sour and spicy sauce",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "chicken-candika"
+          },
+          "tags": []
+        },
+        {
+          "name": "Stuffed Kalmi Kebab (4PCS)",
+          "description": "Chicken drumsticks stuffed with minced chicken and nuts, marinated with classice tandoori marinations and cooked in tandoor.",
+          "prices_in_inr": [
+            475
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "stuffed-kalmi-kebab-4pcs"
+          },
+          "tags": []
+        },
+        {
+          "name": "Cashew Chicken Pakoda",
+          "description": "Tender chicken peices marinated in spicy south indin spices with cashewnuts and deep fried",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "cashew-chicken-pakoda"
+          },
+          "tags": []
+        },
+        {
+          "name": "Phuket Fsih",
+          "description": "A vibrant seafood delight inspired with thai flavours and finshed with spicy zesty sauce",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "phuket-fsih"
+          },
+          "tags": []
+        },
+        {
+          "name": "Greek Balls (Mutton)",
+          "description": "A mediterranean style meat balls made of ground mutton, mint, oregano and breadcrums and fried until golden brown & crispy",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "greek-balls-mutton"
+          },
+          "tags": []
+        },
+        {
+          "name": "Coconut Prawns",
+          "description": "Prawns marinated in sweet and savory flavours, coated in a crispy coconut breadcrumb topping and fried",
+          "prices_in_inr": [
+            575
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "coconut-prawns"
+          },
+          "tags": []
+        },
+        {
+          "name": "Tandoori Lasooni Jhinga",
+          "description": "Jumbo Prawns marinated in lots of fresh garlic and bold indian flavours and cooked in tandoor",
+          "prices_in_inr": [
+            575
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "tandoori-lasooni-jhinga"
+          },
+          "tags": []
+        },
+        {
+          "name": "Singapore Chilli Crab",
+          "description": "An irresistible dish made of succulent crab stir-fried in a rich, spicy, and tangy, tomato-chili sauce infused with garlic, ginger, and aromatic spice",
+          "prices_in_inr": [
+            575
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-signature-collection",
+            "subcategory": "",
+            "item": "singapore-chilli-crab"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "THE SWEET SYMPHONY": {
+      "General": [
+        {
+          "name": "Choice of Ice Cream ( 2 Scoops )",
+          "description": "Vanilla, Chocolate, Butterscotch, Strawberry & Mango",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-sweet-symphony",
+            "subcategory": "",
+            "item": "choice-of-ice-cream-2-scoops"
+          },
+          "tags": []
+        },
+        {
+          "name": "Gulkand ka Jamun ( 2 Pieces)",
+          "description": "Deep-fried, dark-hued milk balls infused with the sweet, rose-petal flavor of gulkand, then soaked in a saffron and rose-scented sugar syrup",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-sweet-symphony",
+            "subcategory": "",
+            "item": "gulkand-ka-jamun-2-pieces"
+          },
+          "tags": []
+        },
+        {
+          "name": "Seasonal Fresh Cut Fruit Platter",
+          "description": "",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-sweet-symphony",
+            "subcategory": "",
+            "item": "seasonal-fresh-cut-fruit-platter"
+          },
+          "tags": []
+        },
+        {
+          "name": "Gajar Ka Halwa",
+          "description": "A rich aramotic pudding made of grated carrots, slow cooked in milk & ghee infused with cardamoms and finshed with nuts to add a delightful crunch",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-sweet-symphony",
+            "subcategory": "",
+            "item": "gajar-ka-halwa"
+          },
+          "tags": []
+        },
+        {
+          "name": "Rasmalai",
+          "description": "Soft and spongy cheese patties soaked in rich sweetned saffron & cardamom flavoured milk syrup",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-sweet-symphony",
+            "subcategory": "",
+            "item": "rasmalai"
+          },
+          "tags": []
+        },
+        {
+          "name": "Choco Walnut Brownie",
+          "description": "A rich, fudgy treat that combine deep, velvety chocolate with the satisfying crunch of toasted walnuts",
+          "prices_in_inr": [
+            299
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-sweet-symphony",
+            "subcategory": "",
+            "item": "choco-walnut-brownie"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chocolate Truffle Pastry",
+          "description": "A chocolate layer pastry with dense, moist chocolate, silky chocolate truffle frosting and chocolate flakes",
+          "prices_in_inr": [
+            299
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-sweet-symphony",
+            "subcategory": "",
+            "item": "chocolate-truffle-pastry"
+          },
+          "tags": []
+        },
+        {
+          "name": "Gulab Jaumn Tiramisu",
+          "description": "A classic fusion dessert that blends creamy Itallian tiramisu with Indian gulab jaum sweet",
+          "prices_in_inr": [
+            299
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-sweet-symphony",
+            "subcategory": "",
+            "item": "gulab-jaumn-tiramisu"
+          },
+          "tags": []
+        },
+        {
+          "name": "No Bake Blue Berry Cheese Cake",
+          "description": "Creamy dessert with a tangy cream cheese filling, sweet blueberry topping, and a crunchy cookie base, all without the need for baking",
+          "prices_in_inr": [
+            299
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-sweet-symphony",
+            "subcategory": "",
+            "item": "no-bake-blue-berry-cheese-cake"
+          },
+          "tags": []
+        },
+        {
+          "name": "Wattalappam",
+          "description": "A Srilankan delicacy, deliciously creamy baked cardamom spiced coconut custard that is sweetened with jaggery",
+          "prices_in_inr": [
+            299
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "the-sweet-symphony",
+            "subcategory": "",
+            "item": "wattalappam"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "AROUND-THE-CLOCK INDULGENCE": {
+      "SANDWICHES & BURGERS": [
+        {
+          "name": "Best Western Plus Vegetable Club Sandwich",
+          "description": "Lettuce, fresh vegetables, coleslaw & sliced cheese with mustard mayo between slices of toasted bread, served with house salad & french fries",
+          "prices_in_inr": [
+            300
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "around-the-clock-indulgence",
+            "subcategory": "sandwiches-burgers",
+            "item": "best-western-plus-vegetable-club-sandwich"
+          },
+          "tags": []
+        },
+        {
+          "name": "Best Western Plus Non-Veg Club Sandwich",
+          "description": "Lettuce, fresh vegetable, chicken salad, fried egg and served with house salad & french fries",
+          "prices_in_inr": [
+            325
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "around-the-clock-indulgence",
+            "subcategory": "sandwiches-burgers",
+            "item": "best-western-plus-non-veg-club-sandwich"
+          },
+          "tags": []
+        },
+        {
+          "name": "Sandwich Plain / Toasted / Grilled",
+          "description": "Selection of cheese / vegetables / egg / chicken / accompanied with house salad & french fries",
+          "prices_in_inr": [
+            250,
+            275,
+            300
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "around-the-clock-indulgence",
+            "subcategory": "sandwiches-burgers",
+            "item": "sandwich-plain-toasted-grilled"
+          },
+          "tags": []
+        },
+        {
+          "name": "Western Burgers",
+          "description": "Available in Vegetarian & Chicken. Served with house salad & french fries",
+          "prices_in_inr": [
+            300,
+            350
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "around-the-clock-indulgence",
+            "subcategory": "sandwiches-burgers",
+            "item": "western-burgers"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "FLAVOURS OF WELLNESS": {
+      "General": [
+        {
+          "name": "Vegetable Clear Soup",
+          "description": "This healthy soup is made with simmering of vegetables in vegetable stock with herbs and seasoning",
+          "prices_in_inr": [
+            200
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "flavours-of-wellness",
+            "subcategory": "",
+            "item": "vegetable-clear-soup"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chicken Clear Soup",
+          "description": "This healthy soup is made with simmering of chicken in vegetable stock with herbs and seasoning",
+          "prices_in_inr": [
+            225
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "flavours-of-wellness",
+            "subcategory": "",
+            "item": "chicken-clear-soup"
+          },
+          "tags": []
+        },
+        {
+          "name": "Healthy Sprouts Salad",
+          "description": "Sprouts with onion, tomato and cucumber and seasoning, tossed in lemon olive dressing",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "flavours-of-wellness",
+            "subcategory": "",
+            "item": "healthy-sprouts-salad"
+          },
+          "tags": []
+        },
+        {
+          "name": "Mix Green Leaf & Veg Salad",
+          "description": "Assorted greens with cherry tomato and olive drizzled with Italian dressing",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "flavours-of-wellness",
+            "subcategory": "",
+            "item": "mix-green-leaf-veg-salad"
+          },
+          "tags": []
+        },
+        {
+          "name": "Steamed Vegetables",
+          "description": "Seasonal vegetables",
+          "prices_in_inr": [
+            300
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "flavours-of-wellness",
+            "subcategory": "",
+            "item": "steamed-vegetables"
+          },
+          "tags": []
+        },
+        {
+          "name": "Stir Fried Vegetables",
+          "description": "Chinese stir fry is a blend of colorful veggies, cooked in a healthy homemade sauce",
+          "prices_in_inr": [
+            350
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "flavours-of-wellness",
+            "subcategory": "",
+            "item": "stir-fried-vegetables"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "TINY TUMMIES MENU": {
+      "General": [
+        {
+          "name": "Fries",
+          "description": "(Salted or Masala)",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "tiny-tummies-menu",
+            "subcategory": "",
+            "item": "fries"
+          },
+          "tags": []
+        },
+        {
+          "name": "Nuggets",
+          "description": "Veg / Chicken",
+          "prices_in_inr": [
+            250,
+            275
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "tiny-tummies-menu",
+            "subcategory": "",
+            "item": "nuggets"
+          },
+          "tags": []
+        },
+        {
+          "name": "Lolly & Pops",
+          "description": "",
+          "prices_in_inr": [
+            330
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "tiny-tummies-menu",
+            "subcategory": "",
+            "item": "lolly-pops"
+          },
+          "tags": []
+        },
+        {
+          "name": "Fishy Fingers",
+          "description": "",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "non-veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "tiny-tummies-menu",
+            "subcategory": "",
+            "item": "fishy-fingers"
+          },
+          "tags": []
+        },
+        {
+          "name": "White & White Pasta",
+          "description": "Veg / Chicken",
+          "prices_in_inr": [
+            400,
+            450
+          ],
+          "currency": "INR",
+          "veg": "both",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "tiny-tummies-menu",
+            "subcategory": "",
+            "item": "white-white-pasta"
+          },
+          "tags": []
+        },
+        {
+          "name": "Veg Maggie",
+          "description": "",
+          "prices_in_inr": [
+            360
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "tiny-tummies-menu",
+            "subcategory": "",
+            "item": "veg-maggie"
+          },
+          "tags": []
+        },
+        {
+          "name": "Methi Dal Rice",
+          "description": "",
+          "prices_in_inr": [
+            425
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "tiny-tummies-menu",
+            "subcategory": "",
+            "item": "methi-dal-rice"
+          },
+          "tags": []
+        },
+        {
+          "name": "Vegetable Khichdi",
+          "description": "",
+          "prices_in_inr": [
+            425
+          ],
+          "currency": "INR",
+          "veg": "veg",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "tiny-tummies-menu",
+            "subcategory": "",
+            "item": "vegetable-khichdi"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "COCKTAILS": {
+      "General": [
+        {
+          "name": "Sapphire Martini",
+          "description": "Balanced mix of gin, blue curacao & lime juice",
+          "prices_in_inr": [
+            650
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "sapphire-martini"
+          },
+          "tags": []
+        },
+        {
+          "name": "Caribbean Lady",
+          "description": "Tropical drink made with rum, pineapple, cranberry, & coconut snapps",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "caribbean-lady"
+          },
+          "tags": []
+        },
+        {
+          "name": "Tom Collins",
+          "description": "Classic mix of gin , sweet & sour mix toped up with soda",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "tom-collins"
+          },
+          "tags": []
+        },
+        {
+          "name": "Sex on the Beach",
+          "description": "Perfect blend with vodka, peach, orange juice, & cranberry juice",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "sex-on-the-beach"
+          },
+          "tags": []
+        },
+        {
+          "name": "Pina Colada",
+          "description": "Creamy coconuty blend made with white rum, pineapple juice and coconut milk",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "pina-colada"
+          },
+          "tags": []
+        },
+        {
+          "name": "Cosmopolitan",
+          "description": "Classic mix of vodka, triple sec, cranberry juice & lime",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "cosmopolitan"
+          },
+          "tags": []
+        },
+        {
+          "name": "Whisky Sour",
+          "description": "Sweet & sour cocktail made with bourbon whisky & egg white",
+          "prices_in_inr": [
+            650
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "whisky-sour"
+          },
+          "tags": []
+        },
+        {
+          "name": "Pink Lady",
+          "description": "Colourful and refreshing drink with gin, strawberry & lime",
+          "prices_in_inr": [
+            650
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "pink-lady"
+          },
+          "tags": []
+        },
+        {
+          "name": "Tequila Sunrise",
+          "description": "Citrusy delight with tequila, orange juice & grenedine",
+          "prices_in_inr": [
+            750
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "tequila-sunrise"
+          },
+          "tags": []
+        },
+        {
+          "name": "Mojito",
+          "description": "Refreshing mint based drink with white rum, mint leaves, lime chunks, and sugar",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "mojito"
+          },
+          "tags": []
+        },
+        {
+          "name": "Martini",
+          "description": "Classic combination of gin / vodka, vermouth ask your barman for the options",
+          "prices_in_inr": [
+            650
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "martini"
+          },
+          "tags": []
+        },
+        {
+          "name": "Margarita",
+          "description": "Mexican traditional cocktail made with tequila, cointreau & sweet & sour mix",
+          "prices_in_inr": [
+            700
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "margarita"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "BREEZERS": {
+      "General": [
+        {
+          "name": "Cranberry",
+          "description": "",
+          "prices_in_inr": [
+            300
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "breezers",
+            "subcategory": "",
+            "item": "cranberry"
+          },
+          "tags": []
+        },
+        {
+          "name": "Black Berry",
+          "description": "",
+          "prices_in_inr": [
+            300
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "breezers",
+            "subcategory": "",
+            "item": "black-berry"
+          },
+          "tags": []
+        },
+        {
+          "name": "Jamaican Passion",
+          "description": "",
+          "prices_in_inr": [
+            300
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "breezers",
+            "subcategory": "",
+            "item": "jamaican-passion"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "SHOOTERS": {
+      "General": [
+        {
+          "name": "Summer Spice",
+          "description": "Spicy mix with vodka, tobasco & lime",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "shooters",
+            "subcategory": "",
+            "item": "summer-spice"
+          },
+          "tags": []
+        },
+        {
+          "name": "Strawberry Smash",
+          "description": "Dark rum with strawberry & lime",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "shooters",
+            "subcategory": "",
+            "item": "strawberry-smash"
+          },
+          "tags": []
+        },
+        {
+          "name": "Kamikaze",
+          "description": "Lemony shot with vodka, lime & triple sec",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "shooters",
+            "subcategory": "",
+            "item": "kamikaze"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "LIQUORS": {
+      "SINGLE MALT WHISKY": [
+        {
+          "name": "Glenfiddich 12 Yrs",
+          "description": "",
+          "prices_in_inr": [
+            800
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "single-malt-whisky",
+            "item": "glenfiddich-12-yrs"
+          },
+          "tags": []
+        },
+        {
+          "name": "Glenlivet 12 Yrs",
+          "description": "",
+          "prices_in_inr": [
+            750
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "single-malt-whisky",
+            "item": "glenlivet-12-yrs"
+          },
+          "tags": []
+        },
+        {
+          "name": "Singleton 12 Yrs",
+          "description": "",
+          "prices_in_inr": [
+            750
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "single-malt-whisky",
+            "item": "singleton-12-yrs"
+          },
+          "tags": []
+        },
+        {
+          "name": "Amrut Amalgam Whisky",
+          "description": "",
+          "prices_in_inr": [
+            600
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "single-malt-whisky",
+            "item": "amrut-amalgam-whisky"
+          },
+          "tags": []
+        }
+      ],
+      "PREMIUM SCOTCH WHISKY": [
+        {
+          "name": "JW Black Label",
+          "description": "",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "jw-black-label"
+          },
+          "tags": []
+        },
+        {
+          "name": "Chivas Regal 12 Yrs",
+          "description": "",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "chivas-regal-12-yrs"
+          },
+          "tags": []
+        },
+        {
+          "name": "JW Red Label",
+          "description": "",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "jw-red-label"
+          },
+          "tags": []
+        },
+        {
+          "name": "Ballantine's Finest",
+          "description": "",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "ballantine-s-finest"
+          },
+          "tags": []
+        },
+        {
+          "name": "100 Pipers 12 Yrs",
+          "description": "",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "100-pipers-12-yrs"
+          },
+          "tags": []
+        },
+        {
+          "name": "100 Pipers",
+          "description": "",
+          "prices_in_inr": [
+            350
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "100-pipers"
+          },
+          "tags": []
+        },
+        {
+          "name": "Black Dog 12 Yrs",
+          "description": "",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "black-dog-12-yrs"
+          },
+          "tags": []
+        },
+        {
+          "name": "Black & White 12 Yrs",
+          "description": "",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "black-white-12-yrs"
+          },
+          "tags": []
+        },
+        {
+          "name": "Teachers 50",
+          "description": "",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "teachers-50"
+          },
+          "tags": []
+        },
+        {
+          "name": "Teachers Highland Cream",
+          "description": "",
+          "prices_in_inr": [
+            350
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "teachers-highland-cream"
+          },
+          "tags": []
+        },
+        {
+          "name": "Black Dog 8 Yrs",
+          "description": "",
+          "prices_in_inr": [
+            350
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "premium-scotch-whisky",
+            "item": "black-dog-8-yrs"
+          },
+          "tags": []
+        }
+      ],
+      "AMERICAN & IRISH WHISKY": [
+        {
+          "name": "Jack Daniel's",
+          "description": "",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "american-irish-whisky",
+            "item": "jack-daniel-s"
+          },
+          "tags": []
+        },
+        {
+          "name": "Jameson",
+          "description": "",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "american-irish-whisky",
+            "item": "jameson"
+          },
+          "tags": []
+        },
+        {
+          "name": "Jim Beam Black",
+          "description": "",
+          "prices_in_inr": [
+            450
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "american-irish-whisky",
+            "item": "jim-beam-black"
+          },
+          "tags": []
+        }
+      ],
+      "DOMESTIC WHISKY": [
+        {
+          "name": "Blenders Pride",
+          "description": "",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "domestic-whisky",
+            "item": "blenders-pride"
+          },
+          "tags": []
+        },
+        {
+          "name": "Antiquity Blue",
+          "description": "",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "domestic-whisky",
+            "item": "antiquity-blue"
+          },
+          "tags": []
+        },
+        {
+          "name": "Signature",
+          "description": "",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "domestic-whisky",
+            "item": "signature"
+          },
+          "tags": []
+        }
+      ],
+      "VODKA": [
+        {
+          "name": "Absolut",
+          "description": "",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "vodka",
+            "item": "absolut"
+          },
+          "tags": []
+        },
+        {
+          "name": "Smirnoff",
+          "description": "",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "vodka",
+            "item": "smirnoff"
+          },
+          "tags": []
+        },
+        {
+          "name": "Magic Moments",
+          "description": "",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "vodka",
+            "item": "magic-moments"
+          },
+          "tags": []
+        }
+      ],
+      "GIN": [
+        {
+          "name": "Bombay Sapphire",
+          "description": "",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "gin",
+            "item": "bombay-sapphire"
+          },
+          "tags": []
+        },
+        {
+          "name": "Blue Ribbon",
+          "description": "",
+          "prices_in_inr": [
+            300
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "gin",
+            "item": "blue-ribbon"
+          },
+          "tags": []
+        }
+      ],
+      "LIQUERS & TEQUILA": [
+        {
+          "name": "Jagermeister",
+          "description": "",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "liquers-tequila",
+            "item": "jagermeister"
+          },
+          "tags": []
+        },
+        {
+          "name": "Bailey’s Irish Cream",
+          "description": "",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "liquers-tequila",
+            "item": "bailey-s-irish-cream"
+          },
+          "tags": []
+        },
+        {
+          "name": "Tequila Silver",
+          "description": "",
+          "prices_in_inr": [
+            400
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "liquers-tequila",
+            "item": "tequila-silver"
+          },
+          "tags": []
+        }
+      ],
+      "RUM": [
+        {
+          "name": "Bacardi White",
+          "description": "",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "rum",
+            "item": "bacardi-white"
+          },
+          "tags": []
+        },
+        {
+          "name": "Bacardi Lemon",
+          "description": "",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "rum",
+            "item": "bacardi-lemon"
+          },
+          "tags": []
+        },
+        {
+          "name": "Old Monk",
+          "description": "",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "rum",
+            "item": "old-monk"
+          },
+          "tags": []
+        }
+      ],
+      "BRANDY": [
+        {
+          "name": "Menson House",
+          "description": "",
+          "prices_in_inr": [
+            200
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "brandy",
+            "item": "menson-house"
+          },
+          "tags": []
+        },
+        {
+          "name": "Kyron",
+          "description": "",
+          "prices_in_inr": [
+            250
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "brandy",
+            "item": "kyron"
+          },
+          "tags": []
+        },
+        {
+          "name": "Bols",
+          "description": "",
+          "prices_in_inr": [
+            300
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "brandy",
+            "item": "bols"
+          },
+          "tags": []
+        }
+      ],
+      "BEERS": [
+        {
+          "name": "Kingfisher Ultra 650ml",
+          "description": "",
+          "prices_in_inr": [
+            525
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "beers",
+            "item": "kingfisher-ultra-650ml"
+          },
+          "tags": []
+        },
+        {
+          "name": "Kingfisher Strong 650ml",
+          "description": "",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "beers",
+            "item": "kingfisher-strong-650ml"
+          },
+          "tags": []
+        },
+        {
+          "name": "Kingfisher Premium 650ml",
+          "description": "",
+          "prices_in_inr": [
+            500
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "beers",
+            "item": "kingfisher-premium-650ml"
+          },
+          "tags": []
+        },
+        {
+          "name": "Budwiser 650ml",
+          "description": "",
+          "prices_in_inr": [
+            525
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "beers",
+            "item": "budwiser-650ml"
+          },
+          "tags": []
+        },
+        {
+          "name": "Budwiser Magnum 650ml",
+          "description": "",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "beers",
+            "item": "budwiser-magnum-650ml"
+          },
+          "tags": []
+        },
+        {
+          "name": "Carlesberg Elephant 650ml",
+          "description": "",
+          "prices_in_inr": [
+            550
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "beers",
+            "item": "carlesberg-elephant-650ml"
+          },
+          "tags": []
+        },
+        {
+          "name": "Beera white 650ml",
+          "description": "",
+          "prices_in_inr": [
+            500
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "beers",
+            "item": "beera-white-650ml"
+          },
+          "tags": []
+        }
+      ],
+      "RED WINE": [
+        {
+          "name": "Jacob’s Creek Cabernet Shiraz",
+          "description": "",
+          "prices_in_inr": [
+            1200
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "red-wine",
+            "item": "jacob-s-creek-cabernet-shiraz"
+          },
+          "tags": []
+        },
+        {
+          "name": "Hardy's Cabernet Merlot",
+          "description": "",
+          "prices_in_inr": [
+            1200
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "red-wine",
+            "item": "hardy-s-cabernet-merlot"
+          },
+          "tags": []
+        },
+        {
+          "name": "Fratelli Merlot",
+          "description": "",
+          "prices_in_inr": [
+            1000
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "red-wine",
+            "item": "fratelli-merlot"
+          },
+          "tags": []
+        },
+        {
+          "name": "Fratelli Shiraz",
+          "description": "",
+          "prices_in_inr": [
+            1000
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "red-wine",
+            "item": "fratelli-shiraz"
+          },
+          "tags": []
+        },
+        {
+          "name": "Sula Cabernet Shiraz",
+          "description": "",
+          "prices_in_inr": [
+            900
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "red-wine",
+            "item": "sula-cabernet-shiraz"
+          },
+          "tags": []
+        }
+      ],
+      "WHITE WINE": [
+        {
+          "name": "Hardy’s Chardonnay",
+          "description": "",
+          "prices_in_inr": [
+            1200
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "white-wine",
+            "item": "hardy-s-chardonnay"
+          },
+          "tags": []
+        },
+        {
+          "name": "Jacob’s Creek Chardonnay",
+          "description": "",
+          "prices_in_inr": [
+            1200
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "white-wine",
+            "item": "jacob-s-creek-chardonnay"
+          },
+          "tags": []
+        },
+        {
+          "name": "Fratelli Chenin",
+          "description": "",
+          "prices_in_inr": [
+            1000
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "white-wine",
+            "item": "fratelli-chenin"
+          },
+          "tags": []
+        },
+        {
+          "name": "Sula Chenin Blanc",
+          "description": "",
+          "prices_in_inr": [
+            900
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "liquors",
+            "subcategory": "white-wine",
+            "item": "sula-chenin-blanc"
+          },
+          "tags": []
+        }
+      ]
+    },
+    "Uncategorized": {
+      "MOCKTAILS": [
+        {
+          "name": "Virgin Mojito",
+          "description": "Classic refreshing drink made from crush of fresh mint leaves, lemon wedges, & brown sugar with ice cubes and topped up with lemonade",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "",
+            "subcategory": "mocktails",
+            "item": "virgin-mojito"
+          },
+          "tags": []
+        },
+        {
+          "name": "Ocean Blue",
+          "description": "Mix of lemon with lemonade juice, litchi Juice, & blue curacao syrup",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "",
+            "subcategory": "mocktails",
+            "item": "ocean-blue"
+          },
+          "tags": []
+        },
+        {
+          "name": "Purple Passion",
+          "description": "Blackcurrant crush and freshly squeezed lime juice with sprite",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "",
+            "subcategory": "mocktails",
+            "item": "purple-passion"
+          },
+          "tags": []
+        },
+        {
+          "name": "Prince Margarita",
+          "description": "Well mix of lemon juice, orange juice, pine apple juice & strawberry",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "",
+            "subcategory": "mocktails",
+            "item": "prince-margarita"
+          },
+          "tags": []
+        },
+        {
+          "name": "Virgin Pina Colada",
+          "description": "Combination of pine apple juice, coconut milk and fresh cream",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "",
+            "subcategory": "mocktails",
+            "item": "virgin-pina-colada"
+          },
+          "tags": []
+        },
+        {
+          "name": "Strawberry Splash",
+          "description": "Try out mix drink of apple juice, cranberry juice and strawberry ice cream",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "",
+            "subcategory": "mocktails",
+            "item": "strawberry-splash"
+          },
+          "tags": []
+        },
+        {
+          "name": "Mango Dream",
+          "description": "Combination of mango juice, mango ice cream & mint leaves",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "",
+            "subcategory": "mocktails",
+            "item": "mango-dream"
+          },
+          "tags": []
+        },
+        {
+          "name": "Crimsong",
+          "description": "Watermelon, apple, & lime juice top up with cranberry juice",
+          "prices_in_inr": [
+            275
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "caf-plus",
+            "menu_type": "food-menu",
+            "category": "",
+            "subcategory": "mocktails",
+            "item": "crimsong"
+          },
+          "tags": []
+        }
+      ]
+    }
+  },
+  "Plus One": {
+    "COCKTAILS": {
+      "General": [
+        {
+          "name": "Long Island Ice Tea",
+          "description": "Exotic cocktail made with 5 white spirits, lime juice & topup with cola",
+          "prices_in_inr": [
+            900
+          ],
+          "currency": "INR",
+          "veg": "",
+          "slugs": {
+            "outlet": "plus-one",
+            "menu_type": "bar-menu",
+            "category": "cocktails",
+            "subcategory": "",
+            "item": "long-island-ice-tea"
+          },
+          "tags": []
+        }
+      ]
+    }
+  }
+}
