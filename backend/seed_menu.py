@@ -27,6 +27,9 @@ async def seed_menu_data():
     
     items_to_insert = []
     
+    # Bar/Alcohol categories that should go to Plus One
+    bar_categories = ['cocktails', 'mocktails', 'breezers', 'shooters', 'liquors']
+    
     # Process Café Plus
     cafe_plus = data.get('Café Plus', {})
     for category_name, category_data in cafe_plus.items():
@@ -34,11 +37,17 @@ async def seed_menu_data():
             for subcategory_name, items in category_data.items():
                 if isinstance(items, list):
                     for item in items:
+                        category_slug = item.get('slugs', {}).get('category', category_name.lower().replace(' ', '-'))
+                        
+                        # Determine if this should go to Plus One (bar menu)
+                        outlet = 'plus-one' if category_slug in bar_categories else 'cafe-plus'
+                        menu_type = 'bar-menu' if outlet == 'plus-one' else 'food-menu'
+                        
                         menu_item = {
                             'id': str(uuid.uuid4()),
-                            'outlet': 'cafe-plus',
-                            'menu_type': 'food-menu',
-                            'category': item.get('slugs', {}).get('category', category_name.lower().replace(' ', '-')),
+                            'outlet': outlet,
+                            'menu_type': menu_type,
+                            'category': category_slug,
                             'subcategory': item.get('slugs', {}).get('subcategory', subcategory_name.lower().replace(' ', '-')),
                             'name': item.get('name', ''),
                             'description': item.get('description', ''),
@@ -52,7 +61,7 @@ async def seed_menu_data():
                         }
                         items_to_insert.append(menu_item)
     
-    # Process Plus One
+    # Process Plus One (if any additional items exist)
     plus_one = data.get('Plus One', {})
     for category_name, category_data in plus_one.items():
         if isinstance(category_data, dict):
@@ -86,8 +95,8 @@ async def seed_menu_data():
         cafe_plus_count = await db.menu_items.count_documents({'outlet': 'cafe-plus'})
         plus_one_count = await db.menu_items.count_documents({'outlet': 'plus-one'})
         
-        print(f"  - Café Plus: {cafe_plus_count} items")
-        print(f"  - Plus One: {plus_one_count} items")
+        print(f"  - Café Plus (Food): {cafe_plus_count} items")
+        print(f"  - Plus One (Bar): {plus_one_count} items")
     else:
         print("No items to insert")
     

@@ -16,12 +16,21 @@ const HomePage = () => {
 
   return (
     <div className="min-h-screen relative overflow-hidden">
-      {/* Background with subtle pattern */}
+      {/* Background Image with Blur */}
       <div 
-        className="absolute inset-0 opacity-5"
+        className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: 'radial-gradient(circle, var(--burgundy) 1px, transparent 1px)',
-          backgroundSize: '30px 30px'
+          backgroundImage: `url('https://customer-assets.emergentagent.com/job_bwp-dining-portal/artifacts/d7ezwh9u_WhatsApp%20Image%202020-08-01%20at%2010.11.29%20AM%20%281%29.webp')`,
+          filter: 'blur(4px)',
+          transform: 'scale(1.1)'
+        }}
+      />
+      
+      {/* Overlay for better readability */}
+      <div 
+        className="absolute inset-0"
+        style={{
+          background: 'linear-gradient(135deg, rgba(250, 246, 242, 0.92) 0%, rgba(250, 246, 242, 0.85) 100%)'
         }}
       />
 

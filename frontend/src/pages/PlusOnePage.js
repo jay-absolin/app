@@ -105,15 +105,15 @@ const PlusOnePage = () => {
   const groupedItems = groupItemsByCategory();
 
   return (
-    <div className="min-h-screen pb-20" style={{ background: 'linear-gradient(135deg, #2C2B2B 0%, #1a1919 100%)' }}>
-      {/* Header */}
-      <header className="sticky top-0 z-40 glass-dark border-b border-gold">
+    <div className="min-h-screen pb-20">
+      {/* Header - Same styling as Café Plus */}
+      <header className="sticky top-0 z-40 glass-burgundy border-b" style={{ borderColor: 'rgba(224, 178, 59, 0.2)' }}>
         <div className="max-w-7xl mx-auto px-4 py-4">
           <div className="flex items-center justify-between gap-4">
             <button
               onClick={() => navigate('/')}
-              className="flex items-center gap-2 text-gold hover:opacity-80"
-              style={{ color: 'var(--gold)' }}
+              className="flex items-center gap-2 text-burgundy hover:opacity-80"
+              style={{ color: 'var(--burgundy)' }}
               data-testid="back-to-home-button"
             >
               <ArrowLeft size={20} />
@@ -148,19 +148,19 @@ const PlusOnePage = () => {
           {/* Search Bar */}
           <div className="mt-4">
             <div className="relative">
-              <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-gold" size={20} />
+              <Search className="absolute left-4 top-1/2 -translate-y-1/2" size={20} style={{ color: 'var(--charcoal)' }} />
               <Input
                 type="text"
                 placeholder="Search cocktails, spirits..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-12 pr-10 py-3 rounded-full glass-dark text-cream"
+                className="w-full pl-12 pr-10 py-3 rounded-full glass"
                 data-testid="search-input"
               />
               {searchQuery && (
                 <button
                   onClick={() => setSearchQuery('')}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-200"
+                  className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-500 hover:text-gray-700"
                   data-testid="clear-search-button"
                 >
                   <X size={18} />
@@ -171,7 +171,7 @@ const PlusOnePage = () => {
 
           {/* Filters */}
           <div className="mt-4 flex items-center gap-3 overflow-x-auto pb-2">
-            <div className="flex items-center gap-2 text-sm font-medium text-gold">
+            <div className="flex items-center gap-2 text-sm font-medium" style={{ color: 'var(--charcoal)' }}>
               <Filter size={16} />
               <span>Categories:</span>
             </div>
@@ -179,7 +179,7 @@ const PlusOnePage = () => {
             <button
               onClick={() => setSelectedCategory('all')}
               className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap ${
-                selectedCategory === 'all' ? 'btn-gold' : 'glass-dark text-cream'
+                selectedCategory === 'all' ? 'btn-primary' : 'glass'
               }`}
               data-testid="category-all-button"
             >
@@ -190,7 +190,7 @@ const PlusOnePage = () => {
                 key={category}
                 onClick={() => setSelectedCategory(category)}
                 className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap ${
-                  selectedCategory === category ? 'btn-gold' : 'glass-dark text-cream'
+                  selectedCategory === category ? 'btn-primary' : 'glass'
                 }`}
                 data-testid={`category-${category}-button`}
               >
@@ -205,21 +205,22 @@ const PlusOnePage = () => {
       <main className="max-w-7xl mx-auto px-4 py-8">
         {Object.keys(groupedItems).length === 0 ? (
           <div className="text-center py-20">
-            <p className="text-xl text-cream">No items found</p>
-            <p className="text-sm mt-2 text-cream opacity-70">Try adjusting your filters or search query</p>
+            <p className="text-xl" style={{ color: 'var(--charcoal)' }}>No items found</p>
+            <p className="text-sm mt-2" style={{ color: 'var(--charcoal)', opacity: 0.7 }}>Try adjusting your filters or search query</p>
           </div>
         ) : (
           Object.entries(groupedItems).map(([category, items]) => (
             <div key={category} className="mb-12">
               <h2 
-                className="text-3xl sm:text-4xl mb-6 text-gold"
+                className="text-3xl sm:text-4xl mb-6"
+                style={{ color: 'var(--burgundy)' }}
                 data-testid={`category-header-${category}`}
               >
                 {formatCategoryName(category)}
               </h2>
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {items.map((item) => (
-                  <MenuItemCard key={item.id} item={item} darkMode />
+                  <MenuItemCard key={item.id} item={item} />
                 ))}
               </div>
             </div>
@@ -228,7 +229,7 @@ const PlusOnePage = () => {
       </main>
 
       {/* Cart Drawer */}
-      <CartDrawer open={cartOpen} onClose={() => setCartOpen(false)} darkMode />
+      <CartDrawer open={cartOpen} onClose={() => setCartOpen(false)} />
     </div>
   );
 };
